@@ -1,8 +1,13 @@
 # Resource MD5 Hashes
 
+> [!NOTE]
+> Created with the aid of AI tooling.
+
 A Manifest V3 Chrome extension that lists the **MD5 hash of every asset** loaded by
 the current tab — JavaScript, CSS, images, fonts, media, and the document itself —
 including cross-origin/CDN resources.
+
+<img width="668" height="544" alt="screenshot" src="https://github.com/user-attachments/assets/da814ec8-a720-4569-b49c-09cb6dafbeab" />
 
 ## Install (unpacked)
 
