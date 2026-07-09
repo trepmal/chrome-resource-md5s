@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Resource MD5 Hashes",
+  "version": "1.0.0",
+  "description": "Lists MD5 hashes of every asset (JS, CSS, images, fonts, ...) loaded by the current tab.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Resource MD5 Hashes",
+    "default_popup": "popup.html"
+  }
+}

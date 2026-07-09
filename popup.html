@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="title-row">
+        <h1>Resource MD5 Hashes</h1>
+        <button id="rescan" title="Rescan the current tab">Rescan</button>
+      </div>
+      <div class="controls">
+        <label class="filter">
+          <input type="checkbox" id="jsOnly" />
+          JavaScript only
+        </label>
+        <input type="search" id="search" placeholder="Filter by URL…" />
+      </div>
+    </header>
+
+    <div id="status" class="status">Scanning…</div>
+
+    <div id="table-wrap">
+      <table id="results" hidden>
+        <thead>
+          <tr>
+            <th class="col-type">Type</th>
+            <th class="col-url">URL</th>
+            <th class="col-md5">MD5</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <footer>
+      <span id="summary"></span>
+      <span class="spacer"></span>
+      <button id="copy">Copy all as JSON</button>
+    </footer>
+
+    <script src="md5.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
